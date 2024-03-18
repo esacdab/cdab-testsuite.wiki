@@ -1,7 +1,7 @@
 # Getting started ⚡️
 
 * ▶️ [Test Site Preparation (this page)](#test-site-preparation)
-* ⏬ [Run your first Test Scenario](Run-your-first-Test-Scenario)
+* ⏬ [Run your first Test Scenario](Run-your-first-Local-Test-Scenario)
 * ⏬ [Perform an End to End Use Case](Perform-an-E2E-Use-Case)
   
 
@@ -83,4 +83,4 @@ This configuration is dsescribed in the [Test Suite configuration compute sectio
 
 🎉  Your are now ready for the next step:
 
-> ⏭️ [Run your first Test Scenario](Run-your-first-Test-Scenario)
+> ⏭️ [Run your first Test Scenario](Run-your-first-Local-Test-Scenario)

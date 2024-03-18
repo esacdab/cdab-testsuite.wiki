@@ -4,11 +4,10 @@ The Test Suite is organized around a series of [Test Scenarios](#Test-Scenarios)
 
 The **Test Scenarios** are designed as a sequence of basic [Test Cases](#Test-Cases) covering one or several functionalities of the Target Site in order to reproduce a typical user operation on the target site.
 
-The following table describes each Test Scenario vided in 2 groups:
+The following table describes each Test Scenario is divided in 2 groups:
 
 * [**Local Test Scenarios**](#Local-Test-Scenarios) are  locally executed measuring metrics of the various functions from the local Test Site towards the Target Site. They are run using the **cdab-client** command line tool.
 * [**Remote Test Scenarios**](#Remote-Test-Scenarios) are remotely executed on a virtual machines within the service providers' cloud infrastructure (when available) measuring metrics of the various functions directy within the Target Site. They are run using the **cdab-remote-client** command line tool.
-
 
 ### Local Test Scenarios
 
@@ -33,17 +32,14 @@ Scenario ID           | Title | Test cases        |
 
 Test Scenario 15 (TS15) covers several end-to-end scenarios which are independent of each other.
 
-
 ## Test Cases
 
 The following sections give a short overview about the simple test cases and how they can be configured and run.
-
 
 <a id="tc101"></a>
 ### TC101: Service Reachability
 
 This test performs multiple concurrent remote HTTP web requests to the front endpoint of the target site. It measures, among other metrics, the average and peak response times.
-
 
 <a id="tc201"></a>
 ### TC201: Basic Query
@@ -51,7 +47,6 @@ This test performs multiple concurrent remote HTTP web requests to the front end
 This test performs a simple filtered search (e.g. by mission or product type) and verfies whether the results match the specified search criteria. The test client sends multiple concurrent remote HTTP web requests to the front OpenSearch API of the target site using the OpenSearch mechanism to query and retrieve the search results. Searches are limited to simple filters (no spatial nor time filters) established randomly on the missions dictionary.
 
 Among the obtained metrics are the average and peak response times, the number of results and the size of the responses.
-
 
 <a id="tc202"></a>
 ### TC202: Complex Query (Geo-Time Filter)
@@ -62,7 +57,6 @@ N queries are prepared with all filters (spatial and time filters included) and 
 
 The obtained metrics are the same as in TC201.
 
-
 <a id="tc203"></a>
 ### TC203: Specific Query (Handle Multiple Results Pages)
 
@@ -70,7 +64,6 @@ This test performs a specific filtered search (e.g. geometry, acquisition period
 The test client sends multiple concurrent remote HTTP web requests to the front OpenSearch API of the target site using the OpenSearch mechanism to query and retrieve the search results over many results pages. The search filters are fixed (a moving window in time).
 
 The obtained metrics are the same as in TC201.
-
 
 <a id="tc204"></a>
 ### TC204: Offline Data Query
@@ -81,18 +74,15 @@ N queries are prepared with simple filters (no spatial nor time filters) plus a 
 
 The obtained metrics are the same as in TC201.
 
-
 <a id="tc211"></a>
 ### TC211: Basic Query from Cloud Services
 
 This test is the remote version of TC201. Its results are derived from executing TC201 from a virtual machine on the target provider's cloud (if the provider offers processing infrastructure).
 
-
 <a id="tc212"></a>
 ### TC212: Complex Query from Cloud Services
 
 This test is the remote version of TC202. Its results are derived from executing TC202 from a virtual machine on the target provider's cloud (if the provider offers processing infrastructure).
-
 
 <a id="tc301"></a>
 ### TC301: Single Remote Online Download
@@ -101,7 +91,6 @@ This test evaluates the download service of the target site for online data.
 The test client makes a single remote download request to retrieve a product file via a product URL.
 
 Among the metrics the test obtains is the throughput of the downloaded data.
-
 
 <a id="tc302"></a>
 ### TC302: Multiple Remote Online Download
@@ -132,12 +121,10 @@ The obtained metrics are the same as in TC301 and also include the latency for t
 
 This test is the remote version of TC301. Its results are derived from executing TC301 from a virtual machine on the target provider's cloud (if the provider offers processing infrastructure).
 
-
 <a id="tc312"></a>
 ### TC312: Multiple Remote Online Download from Cloud Services
 
 This test is the remote version of TC302. Its results are derived from executing TC302 from a virtual machine on the target provider's cloud (if the provider offers processing infrastructure).
-
 
 <a id="tc411"></a>
 ### TC411: Cloud Services Single Virtual Machine Provisioning
@@ -148,7 +135,6 @@ Once the machine is ready, the test client executes a command within a docker co
 
 The obtained metrics include the provisioning latency and and the process duration as well as information about the virtual machine configuration and related costs.
 
-
 <a id="tc412"></a>
 ### TC412: Cloud Services Multiple Virtual Machine Provisioning
 
@@ -156,7 +142,6 @@ This test measures the cloud services capacity of the target site for provisioni
 The test client sends remote web requests using the cloud services API of the target site to request N typical virtual machines. Once a machine is ready, the test client executes a command within a docker container to start TC212 and TC312.
 
 The obtained metrics are the same as in TC411.
-
 
 <a id="tc413"></a>
 ### TC413: Cloud Services Virtual Machine Provisioning for Processing
@@ -176,7 +161,6 @@ The test client sends a request using the cloud services API of the target site 
 
 The obtained metrics are the same as in TC411.
 
-
 <a id="tc501"></a>
 ### TC501: Catalogue Coverage
 
@@ -186,7 +170,6 @@ When timeliness is applicable on a collection, the search excludes the time crit
 
 The obtained metrics include information about the number of results and coverage percentage.
 
-
 <a id="tc502"></a>
 ### TC502: Local Data Coverage
 
@@ -195,7 +178,6 @@ The test client sends multiple concurrent catalogue requests to retrieve the tot
 
 The obtained metrics are the same as in TC501.
 
-
 <a id="tc503"></a>
 ### TC503: Data Offer Consistency
 
@@ -203,7 +185,6 @@ This test evaluates the local data consistency of a target site by data offer co
 The test client sends multiple concurrent catalogue requests to retrieve the total number of online and offline products for all the possible product types.
 
 The obtained metrics are the same as in TC501.
-
 
 <a id="tc601"></a>
 ### TC601: Data Operational Latency Analysis [Time Critical]
@@ -214,7 +195,6 @@ A timeliness is applied on a collection when applicable to limit the search to t
 
 The obtained metrics include the average and maximum data operational latency and information about result quality.
 
-
 <a id="tc602"></a>
 ### TC602: Data Availability Latency Analysis
 
@@ -224,7 +204,6 @@ When a timeliness is applicable on a collection, searches are excluding the time
 
 The obtained metrics include the average and maximum data availability latency and information about result quality.
 
-
 <a id="tc701"></a>
 ### TC701: Data Storage Upload Analysis
 
@@ -232,7 +211,6 @@ This test evaluates the upload performance on a target site’s storage.
 The test client randomly generates a large file uploads it to a newly created storage.
 
 The obtained metrics include the data throughput, i.e. upload speed.
-
 
 <a id="tc702"></a>
 ### TC702: Data Storage Download Analysis
@@ -313,7 +291,7 @@ Test case [TC502](#tc502) performs the same kind of request but requesting only 
 The test case results are reported in arrays of metrics sized to the number of data Collection Division.
 It is not possible to validate every item of the query thus the total results number returned by the search is assumed validated.
 
-Test case [TC503](#tc503) performs a similar test as per [TC502](#tc502) on collections defined in the [Target Site Local Sets](#target-site-local-sets). This test case intent to measure how consistent is the **online data locally managed** by the service provider wrt to the “declared” data offer.
+Test case [TC503](#tc503) performs a similar test as per [TC502](#tc502) on collections defined in the [Target Site Local Sets](./Catalogue-Sets.md#target-site-local-sets). This test case intent to measure how consistent is the **online data locally managed** by the service provider wrt to the “declared” data offer.
 
 All [TC50X](#tc501) test cases results are reported in arrays of metrics sized to the number of data Collection Division.
 It is not possible to validate every item of the query thus the total results number returned by the search is assumed validated.
@@ -329,7 +307,7 @@ This test case aims at representing the latency of availability of the most rece
 2. If no timeliness filter is applicable, a sensing time filter is applied to a time span covering 4 * the maximum expected timeliness of the product type as described in COPE-GSEG-EOPG-PD-14-0017.
 3. By default, a sensing time filter of 40 days is applied
 
-As a result, the following queries are the typical search made at the APIHUB:
+As a result, the following queries are the typical search made at the CDSE:
 
 * "Sentinel-1 Level-0 SAR raw data (RAW) last 4 days",
 * "Sentinel-1 Level-1 Ground Range Detected (GRD) last 4 days",
@@ -353,7 +331,7 @@ As a result, the following queries are the typical search made at the APIHUB:
 * "Sentinel-3 Synergy Level-2 Surface Reflectance Short Time Critical"
 
 Test case [TC602](#tc602) uses the Copernicus Product Types defined in the [Common Baseline Sets](Catalogue-Sets#Common-Baseline-Sets) referenced by the target site to generate a set of queries in order to retrieve **the latest 20 results of the catalogue for every product type**.
-This test case aims at representing the latency of availability of the most recent and critical products with regards to the [Reference Target Site](Configure-The-Test-Suite#service_providersnamedatacatalogue-node) (by default APIHUB). It is desired to discard the time critical product to eliminate the time critical results that would be kept by a target site and not by the reference site.
+This test case aims at representing the latency of availability of the most recent and critical products with regards to the [Reference Target Site](Configure-The-Test-Suite#service_providersnamedatacatalogue-node) (by default CDSE). It is desired to discard the time critical product to eliminate the time critical results that would be kept by a target site and not by the reference site.
 
 As a result, the following typical queries are generated:
 

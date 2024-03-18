@@ -1,15 +1,15 @@
-In this page, we will run the Test Scenario #1 testing the Target Site availability with a ping, query Simple data and download single data. We assume you have followed the first part of this guide and the [Test Site Preparation](Home#test-site-preparation)
+In this page, we will run the some of the [Local Test Scenarios](Test-Scenarios-Description#Local-Test-Scenarios) testing the Target Site availability, data search and download. We assume you have followed the first part of this guide and the [Test Site Preparation](Home#test-site-preparation)
 
 We are going to run some Test Scenarios with 2 Target Sites:
 
-* [Test Scenario TS01](Test-Scenarios-Description#ts01) on [Copernicus Open Access Hub](https://scihub.copernicus.eu/)
-* [Test Scenario TS02](Test-Scenarios-Description#ts02) on [Copernicus Open Access Hub](https://scihub.copernicus.eu/)
-* [Test Scenario TS05](Test-Scenarios-Description#ts05) on [Mundi Web Services](https://mundiwebservices.com)
-* [Test Scenario TS13](Test-Scenarios-Description#ts13) on [Mundi Web Services](https://mundiwebservices.com)
+* [Test Scenario TS01](Test-Scenarios-Description#ts01) on [Copernicus Data Space Ecosystem](https://dataspace.copernicus.eu/)
+* [Test Scenario TS02](Test-Scenarios-Description#ts02) on [Copernicus Data Space Ecosystem](https://dataspace.copernicus.eu/)
+* [Test Scenario TS05](Test-Scenarios-Description#ts05) on [ONDA](https://www.onda-dias.eu/)
+* [Test Scenario TS13](Test-Scenarios-Description#ts13) on [ONDA](https://www.onda-dias.eu/)
 
 > 💡 All Test Scenarios and their Test Cases are described in the [Test Scenarios Description](Test-Scenarios-Description) page.
 
-The Test Scenarios are run via 2 different command line tools according to the type of Test Tcenario:
+The Test Scenarios are run via 2 different command line tools according to the type of Test Scenario:
 
 * [**Local Test Scenarios**](Test-Scenarios-Description#Local-Test-Scenarios) are  locally executed and ran using **cdab-client** command line tool.
 * [**Remote Test Scenarios**](Test-Scenarios-Description#Remote-Test-Scenarios) are remotely executed on a virtual machines within the service providers' cloud infrastructure and ran using **cdab-remote-client** command line tool.

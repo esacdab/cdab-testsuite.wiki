@@ -1,6 +1,6 @@
 This page give a brief overview of how are structured the results in the `json` files produced by the [Command Line Tools](Command-Line-Tools)
 
-For this description, we will use a the result produced by the [Test Scenario TS01](Test-Scenarios-Description#ts01) on [Copernicus Open Access Hub](https://scihub.copernicus.eu/) in the [Run your first Test Scenario](Run-your-first-Test-Scenario) guide.
+For this description, we will use a the result produced by the [Test Scenario TS01](Test-Scenarios-Description#ts01) on [Copernicus Open Access Hub](https://scihub.copernicus.eu/) in the [Run your first Test Scenario](Run-your-first-Local-Test-Scenario) guide.
 
 ## Test Scenario Result File Name
 
