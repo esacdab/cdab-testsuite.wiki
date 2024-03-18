@@ -23,7 +23,7 @@ This message shows that your installation appears to be working correctly.
 ...
 ```
 
-### Using a Test Suite container
+### Using the Test Suite container
 
 It is higly recommended to use the Test Suite from a container to ensure benchmark isolation as we do in this benchmark.
 The Test Suite is packaged and delivered as a [Docker](https://docker.com) image ready to run Test Scenarios.
@@ -34,24 +34,23 @@ You can either
 
 or
 
-🚢 Use the [latest release version](https://hub.docker.com/repository/docker/esacdab/testsuite) available on Docker Hub as [esacdab/testsuite:latest](https://hub.docker.com/r/esacdab/testsuite)
+🚢 Use the [latest release version](https://hub.docker.com/repository/docker/esacdab/testsuite) available on Docker Hub as [ghcr.io/esacdab/cdab-testsuite::latest](https://github.com/esacdab/cdab-testsuite/pkgs/container/cdab-testsuite)
 
 Pull the latest version of the image with this command
 
 ```console
-$ docker pull esacdab/testsuite:latest
+$ docker pull ghcr.io/esacdab/cdab-testsuite:latest
 
-latest: Pulling from esacdab/testsuite
+latest: Pulling from ghcr.io/esacdab/cdab-testsuite:latest
 af4b0a2388c6: Already exists
 c62fd00f9e96: Pulling fs layer
 6689ef7e656b: Pulling fs layer
 ...
-Digest: sha256:5b0f66149f946884af5a9993abe17ff7c2717070c6b2fd9b95091301e3016de4
-Status: Downloaded newer image for esacdab/testsuite:latest
-docker.io/esacdab/testsuite:latest
+Status: Downloaded newer image for ghcr.io/esacdab/cdab-testsuite:latest
+ghcr.io/esacdab/cdab-testsuite:latest
 ```
 
-In this guide, we assume using a locally packaged Test Suite so we will refer to `esacdab/testsuite:latest` as the docker image. Please substitute with your image tag.
+In this guide, we assume using a locally packaged Test Suite so we will refer to `ghcr.io/esacdab/cdab-testsuite:latest` as the docker image. Please substitute with your image tag.
 
 ### Prepare the Test Suite configuration (config.yaml)
 
@@ -62,45 +61,25 @@ The only necessary step is to set the credentials with yours.
 
 First download the [config.sample.yaml](../blob/master/src/cdab-client/config.sample.yaml) to your working directory as `config.yaml`
 
-For instance, we will set the credentials for the SciHub and MUNDI DIAS.
+For instance, we will set the credentials for the CDSE.
 
-Scihub uses the username and the password that you set at the registration of the [Copernicus Open Access Hub](https://scihub.copernicus.eu/).
+CDSE uses the username and the password that you set at the registration of the [Copernicus Data Space Ecosystem](https://dataspace.copernicus.eu/).
 
-Edit the downloaded `config.yaml` and find the `SciHub` section in `service_providers` node. Change the `username:password` string by your username and password.
+Edit the downloaded `config.yaml` and find the `cdse` section in `service_providers` node. Change the `username:password` string by your username and password.
 
 ```yaml
 ...
-  SciHub:
+  cdse:
     max_catalogue_thread: 1
     max_download_thread: 2
     data:
-      url: https://scihub.copernicus.eu/dhus
+      url: https://catalogue.dataspace.copernicus.eu/odata/v1
       credentials: username:password
 ...
 ```
 
-Do the same for the `MUNDI` section. Here in addition, you must set your S3 key ID and the corresponding secret key as described in the section "Download with S3 API" in [Mundi Web Services documentation](https://mundiwebservices.com/help/documentation). Furthermore you must edit the cloud access and account settings for the processing-related scenarios.
-
-```yaml
-...
-   MUNDI:
-    max_catalogue_thread: 5
-    max_download_thread: 2
-    data:
-      url: https://mundiwebservices.com/acdc/catalog/proxy/search
-      credentials: username:password
-      s3_key_id: id
-      s3_secret_key: "secret"
-      ...
-    compute:
-      auth_url: https://iam.eu-de.otc.t-systems.com:443/v3
-      username: "cloud-username"
-      password: "cloud-password"
-      project_name: "project-name"
-      user_domain_name: "user-domain-name"
-      ...
-      
-```
+If you have an account that allows you to use cloud resources, you can set the cloud access and account settings for the [remote tests scenarios](./Test-Scenarios-Description.md#remote-test-scenarios).
+This configuration is dsescribed in the [Test Suite configuration compute section](./Configure-The-Test-Suite.md#service_providersnamecompute-node).
 
 🎉  Your are now ready for the next step:
 
