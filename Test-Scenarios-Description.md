@@ -1,13 +1,13 @@
-The Test Suite is organized around a series of [Test Scenarios](#Test-Scenarios) chaining a set of [Test Cases](#Test-Cases).
+The Test Suite is organized around a series of [Test Scenarios](#test-scenarios) chaining a set of [Test Cases](#test-cases).
 
 ## Test Scenarios
 
-The **Test Scenarios** are designed as a sequence of basic [Test Cases](#Test-Cases) covering one or several functionalities of the Target Site in order to reproduce a typical user operation on the target site.
+The **Test Scenarios** are designed as a sequence of basic [Test Cases](#test-cases) covering one or several functionalities of the Target Site in order to reproduce a typical user operation on the target site.
 
 The following table describes each Test Scenario is divided in 2 groups:
 
-* [**Local Test Scenarios**](#Local-Test-Scenarios) are  locally executed measuring metrics of the various functions from the local Test Site towards the Target Site. They are run using the **cdab-client** command line tool.
-* [**Remote Test Scenarios**](#Remote-Test-Scenarios) are remotely executed on a virtual machines within the service providers' cloud infrastructure (when available) measuring metrics of the various functions directy within the Target Site. They are run using the **cdab-remote-client** command line tool.
+* [**Local Test Scenarios**](#local-test-scenarios) are  locally executed measuring metrics of the various functions from the local Test Site towards the Target Site. They are run using the **cdab-client** command line tool.
+* [**Remote Test Scenarios**](#remote-test-scenarios) are remotely executed on a virtual machines within the service providers' cloud infrastructure (when available) measuring metrics of the various functions directy within the Target Site. They are run using the **cdab-remote-client** command line tool.
 
 ### Local Test Scenarios
 

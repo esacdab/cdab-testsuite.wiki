@@ -81,7 +81,7 @@ ARGUMENTS
 * If configured via the `floating_ip` key in the main configuration file, get the list of available floating IP addresses and make sure they are sufficient to perform all tests in parallel.
 * Delete old virtual machines no longer in use according to the `max_retention_hours` global setting.
 * Start a new thread for each requested virtual machine (`-vm` option) and do the following in parallel for each:
- 
+
   * Create the virtual machine (using the `openstack server create` command or an equivalent for other providers)
   * If configured via the `floating_ip` key in the main configuration file, assign a floating IP address to the virtual machine (using the `openstack server add floating ip` command or an equivalent for other providers if applicable).
   * If configured via the `use_volume` key, create and attach the volume to the virtual machine (using the `openstack volume create` and `openstack server add volume` commands or equivalents for other providers if applicable) and partition, format and mount the volume.
@@ -94,4 +94,3 @@ ARGUMENTS
   * Delete the virtual machine (using the `openstack server delete` command or an equivalent for other providers).
 
 * When all threads have completed, calculate the metrics described above and produce a `TSXXResults.json` [result file](Test-Results-Description) containing the information about the executed test scenario and an updated `junit.xml`.
-

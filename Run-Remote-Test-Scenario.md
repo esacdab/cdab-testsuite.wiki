@@ -24,7 +24,7 @@ docker run --detach --name testsite-1 esacdab/testsuite:latest
 
 Your Test Site Container should be ready. You can control it with the following command and yoiu should have a similar output
 
-```
+```console
 $ docker ps
 
 CONTAINER ID        IMAGE                                               COMMAND                  CREATED              STATUS              PORTS                    NAMES
@@ -261,7 +261,7 @@ docker cp testsite-1:TS05Results.json testsite-1-TS05-Mundi-results.json
 
 In this section, we will run the Test Scenarios [TS13](Test-Scenarios-Description#ts13) on [Mundi Web Services](https://mundiwebservices.com).
 
-You have to configure the config.yaml file and set the values in the [`compute`](#service_providersnamecompute-node) section. They regard cloud authentication and VM parameters.
+You have to configure the config.yaml file and set the values in the [`compute`](./Configure-The-Test-Suite.md#service_providersnamecompute-node) section. They regard cloud authentication and VM parameters.
 Make sure the private key file (`private_key_file` setting) for SSH connections is in the correct location.
 Make also sure the docker authentication file is configured correctly under the `global` section. This is necessary for downloading the docker image used for the processing.
 
@@ -402,5 +402,4 @@ docker rm testsite-1
 ```
 
 > ⚠️ It is important to clean container after a benchmark session. Indeed, it contains its own image and all the data downloaded during the tests. Severall gigabytes of disk space may be used!
-
 > ⏭️ You can now [Perform an End to End Use Case](Perform-an-E2E-Use-Case)

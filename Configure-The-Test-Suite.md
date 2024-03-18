@@ -1,6 +1,6 @@
 The command line tools rely on a configuration file in YAML format in which information about the various providers is configured. The YAML format is hierarchical and this page will describe each of the nodes for every level.
 
-The software suite contains a [sample configuration file](../blob/master/src/cdab-client/config.sample.yaml) that is ready to use apart from the user credentials which have to be replaced with correct ones.
+The software suite contains a [sample configuration file](../blob/main/src/cdab-client/config.sample.yaml) that is ready to use apart from the user credentials which have to be replaced with correct ones.
 
 The following sections explain he configuration which consists of two main nodes:
 
@@ -90,7 +90,6 @@ The **cdab-remote-client** uses OpenStack which all DIAS providers support. Most
 * `cost_hourly`: Hourly cost of VM of specified flavour. The default is *0*. If there is more than one flavour, the value has to be an array of the same size.
 * `currency`: Payment currency. The default is *EUR*.
 
-
 ### `service_providers.<name>.storage` node
 
 These settings configure storage access for the service providers. They are relevant for TS07.
@@ -110,12 +109,10 @@ For storage offers supporting the S3 protocol, the following settings have to be
 * `s3_key_id`:  The S3 key ID, a combination of numbers and letters, usually 20 characters long.
 * `s3_secret_key`: The corresponding S3 secret key, another string consisting of numbers, letters and slashes, usually 40 characters long.
 
-
 In all cases, settings for the size range of the test content can be made:
 
 * `min_upload_size`: Minimum size of generated file to upload (and subsequently download), in MB.
 * `max_upload_size`: Maximum size of generated file to upload (and subsequently download), in MB.
-
 
 ## `data` node
 
@@ -145,13 +142,13 @@ Each value of the `collections` dictionary contains:
 
 #### OpenSearch **parameter**
 
-Each **collection** in a **set** is defined by the filters used to build the catalogue query towards the Target Site. Since all target Sites do not used the same filters, the [OpenSearch](https://github.com/dewitt/opensearch/blob/master/opensearch-1-1-draft-6.md) and its extensions are used as a common standard to define those filters. The Test Suiste then maps the filters accordingly for each Target Site's data access catalogue search function.
+Each **collection** in a **set** is defined by the filters used to build the catalogue query towards the Target Site. Since all target Sites do not used the same filters, the [OpenSearch](https://github.com/dewitt/opensearch/blob/main/opensearch-1-1-draft-6.md) and its extensions are used as a common standard to define those filters. The Test Suiste then maps the filters accordingly for each Target Site's data access catalogue search function.
 
 Each item of the `parameters` array contains:
 
 * `key`: unique key in the array identifying the filter
 * `full_name`: OpenSearch Fully Qualified Name of the filter in the form `{namespace}name`. The following namespaces and their filters are supported:
-  * `http://a9.com/-/spec/opensearch/1.1/`: Common [OpenSearch](https://github.com/dewitt/opensearch/blob/master/opensearch-1-1-draft-6.md) filters
+  * `http://a9.com/-/spec/opensearch/1.1/`: Common [OpenSearch](https://github.com/dewitt/opensearch/blob/main/opensearch-1-1-draft-6.md) filters
   * `http://a9.com/-/opensearch/extensions/geo/1.0/`: Geographic filters of the [OpenSearch Geo and Time Extensions](https://www.ogc.org/standards/opensearchgeo)
   * `http://a9.com/-/opensearch/extensions/time/1.0/`: Time filters of the [OpenSearch Geo and Time Extensions](https://www.ogc.org/standards/opensearchgeo)
   * `http://a9.com/-/opensearch/extensions/eo/1.0/`: Earth Observation filters of the [OpenSearch Extension for Earth Observation](https://www.ogc.org/standards/opensearch-eo)
