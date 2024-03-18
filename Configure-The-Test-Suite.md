@@ -16,7 +16,7 @@ The following settings have a general scope and apply across providers.
 
 The following settings are related to processing-related test scenarios and apply across providers.
 
-* `docker_config`: The location of the Docker authentication file (*config.json*). This file is required to authenticate with the CDAB Docker repository to install the image for the testing on the virtual machine. This type of file can be obtained by running the following command and authenticating with the repository username and password.
+* `docker_config`: The location of the Docker configuration file (*config.json*) containing the authentication. This file is required to authenticate with the CDAB Docker repository to install the image for the testing on the virtual machine. This type of file can be obtained by running the following command and authenticating with the repository username and password.
 * `connect_retries`: Number of attempts to connect to virtual machines via SSH.
 * `connect_interval`: Interval between attempts to connect to virtual machines via SSH (in seconds, fraction also possible).
 * `ca_certificate`: An array of optional certificates to be installed on virtual machines used for processing.

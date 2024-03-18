@@ -335,4 +335,4 @@ docker rm testsite-1
 > [!WARNING]  
 > It is important to clean container after a benchmark session. Indeed, it contains its own image and all the data downloaded during the tests. Severall gigabytes of disk space may be used!
 
-> ⏭️ You can now [run the Remote Test Scenarios](./Run-Remote-Test-Scenario.md).
+> ⏭️ You can now [run the Remote Test Scenarios](./Run-Remote-Test-Scenario).

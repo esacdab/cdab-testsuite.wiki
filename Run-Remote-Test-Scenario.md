@@ -54,7 +54,7 @@ Make also sure the docker authentication file is configured correctly under the 
 This Test Scenario will measure the computing performance of a typical Earth Observation Processing Algorithm on the Target Site cloud infrastructure. Most of the load shall be done on the virtual machine started on the remote infrastructure. The local container will simply wait for the completion and compile the metrics.
 
 ```console
-docker exec -it testsite-1 cdab-remote-client -v -conf=config.yaml -v -vm=1 -sp=cdse-ts -ts=MUNDI -n=MUNDI TS13
+docker exec -it testsite-1 cdab-remote-client -v -conf=config.yaml -v -vm=1 -sp=cdse-ts -ts=cdse-ts -n=Local TS13
 ```
 
 The output of the console will show the progress of the Test Cases:
