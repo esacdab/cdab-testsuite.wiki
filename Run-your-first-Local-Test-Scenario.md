@@ -134,7 +134,8 @@ docker cp testsite-1:TS01Results.json testsite-1-TS01-cdse-results.json
 
 The file contains all the metrics for each [Test Case](Test-Scenarios-Description#test-cases) measured during the benchmark.
 
-> 💡 The Test Results document produced by the tools are described in the[Test Results Description](Test-Results-Description) page.
+> [!TIP]  
+> The Test Results document produced by the tools are described in the[Test Results Description](Test-Results-Description) page.
 
 Let's now start the second Test Scenario [TS02](Test-Scenarios-Description#ts02)
 
