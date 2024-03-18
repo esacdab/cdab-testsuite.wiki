@@ -6,7 +6,8 @@ We are going to run some Test Scenarios with 2 Target Sites:
 * [Test Scenario TS02](Test-Scenarios-Description#ts02) on [Copernicus Data Space Ecosystem](https://dataspace.copernicus.eu/)
 * [Test Scenario TS05](Test-Scenarios-Description#ts05) on [ONDA](https://www.onda-dias.eu/)
 
-> 💡 All Test Scenarios and their Test Cases are described in the [Test Scenarios Description](Test-Scenarios-Description) page.
+> [!TIP]  
+> All Test Scenarios and their Test Cases are described in the [Test Scenarios Description](Test-Scenarios-Description) page.
 
 The Local Test Scenarios are run using **cdab-client** command line tool.
 
@@ -22,7 +23,7 @@ docker run --detach --name testsite-1 ghcr.io/esacdab/cdab-testsuite:latest
 
 Your Test Site Container should be ready. You can control it with the following command and you should have a similar output
 
-```
+```console
 $ docker ps
 
 CONTAINER ID        IMAGE                                               COMMAND                  CREATED              STATUS              PORTS                    NAMES
@@ -324,6 +325,7 @@ docker stop testsite-1
 docker rm testsite-1
 ```
 
-> ⚠️ It is important to clean container after a benchmark session. Indeed, it contains its own image and all the data downloaded during the tests. Severall gigabytes of disk space may be used!
+> [!WARNING]  
+> It is important to clean container after a benchmark session. Indeed, it contains its own image and all the data downloaded during the tests. Severall gigabytes of disk space may be used!
 
 > ⏭️ You can now [run the Remote Test Scenarios](./Run-Remote-Test-Scenario.md).
