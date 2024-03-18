@@ -308,7 +308,13 @@ This test scenario will produce a lot of output as it will scan the entire catal
 After some minutes, once completed...
 
 ```console
-
+2024-03-18 09:21:48,426 [.NET ThreadPool Worker] DEBUG cdabtesttools.Measurement.MeasurementsAnalyzer - Data Collection Division : Sentinel-1 RAW last 3D,Sentinel-1 SLC,Sentinel-1 GRD,Sentinel-1 OCN,Sentinel-2 L1C,Sentinel-2 L2A,Sentinel-3 OLCI L1 NTC,Sentinel-3 OLCI L2 Land FR NTC,Sentinel-3 OLCI L2 Land RR NTC,Sentinel-3 SRAL L1 NTC,Sentinel-3 SRAL L2 Land NTC,Sentinel-3 SLSTR L1 NTC,Sentinel-3 SLSTR L2 Land NTC,Sentinel-3 SYNERGY L2 NTC,Sentinel-3 STC,Sentinel-5P L1B,Sentinel-5P L2 Offline,Sentinel-5P L2 NRT,Sentinel-5P L2 RPROstring
+2024-03-18 09:21:48,426 [.NET ThreadPool Worker] DEBUG cdabtesttools.Measurement.MeasurementsAnalyzer - Target Total Results : 0,625573,75807,0,0,3500467,0,0,0,0,4927,0,0,6343,0,0,53058,0,0#
+2024-03-18 09:21:48,426 [.NET ThreadPool Worker] DEBUG cdabtesttools.Measurement.MeasurementsAnalyzer - Reference Total Results : 1852,2449487,3081342,1175482,41189860,40775169,1141042,1163014,73965,431300,152242,1717925,1997748,747954,1105892,405154,329728,2617282,368929#
+2024-03-18 09:21:48,426 [.NET ThreadPool Worker] DEBUG cdabtesttools.Measurement.MeasurementsAnalyzer - Data Offer Consistency : 0,25.54,2.46,0,0,8.58,0,0,0,0,3.24,0,0,0.85,0,0,16.09,0,0%
+2024-03-18 09:21:48,455 [1] INFO  cdabtesttools.MainClass - ********************************
+2024-03-18 09:21:48,455 [1] INFO  cdabtesttools.MainClass - *   COMPLETED TEST SCENARIOS   *
+2024-03-18 09:21:48,455 [1] INFO  cdabtesttools.MainClass - ********************************
 ```
 
 ... we copy the results

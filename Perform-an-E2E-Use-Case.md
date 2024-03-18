@@ -60,4 +60,3 @@ Once completed, copy the results
 ```console
 docker cp testsite-2:TS06Results.json testsite-2-TS06-Target-results.json
 ```
-
