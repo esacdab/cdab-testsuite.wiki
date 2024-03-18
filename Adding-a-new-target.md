@@ -20,7 +20,7 @@ Depending on the complexity of the provider's interface it can make sense to hav
 
 Furthermore, the `TargetSiteWrapper` class needs to be changed so that the new wrapper class is instantiated when the cdab-client is used with a configuration for that new target site. The `TargetSiteWrapper` class is found in [TargetSiteWrapper.cs](../blob/main/src/cdab-client/Target/TargetSiteWrapper.cs).
 
-For the specific classes to be implemented there is the [SampleTarget folder](../tree/master/src/cdab-client/SampleTarget/) with a functioning example for two different types of data source API.
+For the specific classes to be implemented there is the [SampleTarget folder](../blob/main/src/cdab-client/SampleTarget/) with a functioning example for two different types of data source API.
 
 The **cdab-client** relies on a configuration file, and such a file is provided for testing purposes in [config.sample.yaml](../blob/main/src/cdab-client/config.test.yaml). The file needs adjustments before the tests.
 
@@ -81,7 +81,7 @@ There are two main types of data sources (or catalogues):
 
 ## OpenSearch-compatible catalogue
 
-To make this case work, adjust three files in the [SampleTarget folder](../tree/master/src/cdab-client/SampleTarget/):
+To make this case work, adjust three files in the [SampleTarget folder](../blob/main/src/cdab-client/SampleTarget/):
 
 * In [SampleOpenSearchRequest](../blob/main/src/cdab-client/SampleTarget/SampleOpenSearchRequest.cs), adjust the `GetResponse` method.
 * In [SampleOpenSearchable](../blob/main/src/cdab-client/SampleTarget/SampleOpenSearchable.cs), adjust the `GetOpenSearchParameters` and `Create` methods.
@@ -91,7 +91,7 @@ There are comments in the code helping to identify the crucial sections.
 
 ## Proprietary catalogue
 
-The work to be done is fundamentally the same as in the OpenSearch case. Adjust three files in the [SampleTarget folder](../tree/master/src/cdab-client/SampleTarget/):
+The work to be done is fundamentally the same as in the OpenSearch case. Adjust three files in the [SampleTarget folder](../blob/main/src/cdab-client/SampleTarget/):
 
 * In [SampleVirtualOpenSearchRequest](../blob/main/src/cdab-client/SampleTarget/SampleVirtualOpenSearchRequest.cs), adjust the `GetResponse` method.
 * In [SampleVirtualOpenSearchable](../blob/main/src/cdab-client/SampleTarget/SampleVirtualOpenSearchable.cs), adjust the `GetOpenSearchParameters` and `Create` methods.
