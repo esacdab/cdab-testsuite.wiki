@@ -1,9 +1,9 @@
 In this page, we will run a test of the [Remote Test Scenarios](Test-Scenarios-Description#remote-test-scenarios) testing the Target Site availability, data search and download. We assume you have followed the first part of this guide and the [Test Site Preparation](Home#test-site-preparation)
 
-We are going to run the following Test Scenarios with 2 Target Sites:
+We are going to run the following Test Scenarios:
 
 * [Test Scenario TS13](Test-Scenarios-Description#ts13) on [Copernicus Data Space Ecosystem](https://dataspace.copernicus.eu/) using the [T-SYSTEMS cloud infrastructure](https://www.open-telekom-cloud.com/en/solutions/use-cases/high-performance-computing/copernicus-data-space-ecosystem).
-* [Test Scenario TS13](Test-Scenarios-Description#ts13) on [Amazon Web Services](https://aws.amazon.com/)
+<!-- * [Test Scenario TS13](Test-Scenarios-Description#ts13) on [Amazon Web Services](https://aws.amazon.com/) -->
 
 > [!TIP]
 > All Test Scenarios and their Test Cases are described in the [Test Scenarios Description](Test-Scenarios-Description) page.
