@@ -46,7 +46,7 @@ docker exec -it testsite-2 cdab-client -v -tsn=testsite-2 -tn=Target TS05
 Once completed, copy the results
 
 ```console
-docker cp testsite-2:TS05Results.json testsite-2-TS05-Target-results.json
+docker cp testsite-2:/home/jenkins/TS05Results.json testsite-2-TS05-Target-results.json
 ```
 
 Execute Test Scenario 06 (replace `Target` with the Target Site key)
@@ -58,5 +58,5 @@ docker exec -it testsite-2 cdab-client -v -tsn=testsite-2 -tn=Target TS06
 Once completed, copy the results
 
 ```console
-docker cp testsite-2:TS06Results.json testsite-2-TS06-Target-results.json
+docker cp testsite-2:/home/jenkins/TS06Results.json testsite-2-TS06-Target-results.json
 ```

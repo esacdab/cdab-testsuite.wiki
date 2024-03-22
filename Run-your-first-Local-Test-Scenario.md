@@ -129,7 +129,7 @@ Bye
 We will now copy the benchmark results of this Test Scenario run.
 
 ```console
-docker cp testsite-1:TS01Results.json testsite-1-TS01-cdse-results.json
+docker cp testsite-1:/home/jenkins/TS01Results.json testsite-1-TS01-cdse-results.json
 ```
 
 The file contains all the metrics for each [Test Case](Test-Scenarios-Description#test-cases) measured during the benchmark.
@@ -223,7 +223,7 @@ Bye
 ... we copy the results
 
 ```console
-docker cp testsite-1:TS02Results.json testsite-1-TS02-cdse-results.json
+docker cp testsite-1:/home/jenkins/TS02Results.json testsite-1-TS02-cdse-results.json
 ```
 
 ## Run Cataloge Coverage Test Scenario
@@ -320,7 +320,7 @@ After some minutes, once completed...
 ... we copy the results
 
 ```console
-docker cp testsite-1:TS05Results.json testsite-1-TS05-onda-results.json
+docker cp testsite-1:/home/jenkins/TS05Results.json testsite-1-TS05-onda-results.json
 ```
 
 ## Stop and Clean the Test Site Container

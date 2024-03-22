@@ -30,7 +30,7 @@ CONTAINER ID        IMAGE                                               COMMAND 
 Let's now copy the `config.yaml` file [previously prepared](Home#prepare-the-test-suite-configuration-configyaml) to the container
 
 ```console
-docker cp config.yaml testsite-1:config.yaml
+docker cp config.yaml testsite-1:/home/jenkins/config.yaml
 ```
 
 For the processing scenario running on a virtual machine in the T-System cloud, we also have to copy the private key file for the SSH access and the docker configuration file for the download of the docker image that is used for the processing.
@@ -175,7 +175,7 @@ Obtained metrics
 ... we copy the results
 
 ```console
-docker cp testsite-1:TS13Results.json testsite-1-TS13-cdse-ts-results.json
+docker cp testsite-1:/home/jenkins/TS13Results.json testsite-1-TS13-cdse-ts-results.json
 ```
 
 ## Stop and Clean the Test Site Container
